@@ -1,0 +1,6 @@
+{
+  "name": "Kill Your Manager 2 – Office Revenge",
+  "description": "A satirical cartoon office arcade dart game powered by Phaser 3 and Matter.js physics. Customize your manager caricature, aim with mouse or touch, and chase bullseyes across three difficulty tiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
